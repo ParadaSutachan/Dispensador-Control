@@ -1,17 +1,14 @@
-# Automated Fertilizer Dispenser Control System
+# Variable-Rate Granular Fertilizer Dispenser: Cascade PI vs. LQR Control
 
-Control software developed in Python for a Raspberry Pi-based automated fertilizer dispenser using Pololu motor drivers (Electronic Engineering Undergraduate Thesis).
+Embedded control system and comparative evaluation between a **Master-Slave (Cascade) PI** controller and a **Discrete LQR** controller with a state observer for variable-rate fertilizer application (Electronic Engineering Undergraduate Thesis — Universidad de Ibagué).
 
 ## Overview
-This repository contains the embedded control logic responsible for regulating motor actuation and dosing precision in an automated agricultural fertilizer dispensing prototype.
+Control system developed in Python and MATLAB/Simulink for a dual-hopper granular fertilizer dispenser equipped with motors/encoders, a load cell + HX711, and a NEO-6M GPS module. It estimates mass flow dynamically and adjusts application rates based on field zones (`.shp` polygons) and operator speed.
 
-## Hardware & Tech Stack
-* **Controller:** Raspberry Pi
-* **Actuation / Drivers:** Pololu motor drivers
-* **Language:** Python
-* **Domain:** Embedded Control Systems & Agricultural Automation
+## Key Highlights
+* **System Identification:** Discrete-time models ($ T_s = 0.2\text{ s} $) identified in MATLAB across fertilizers (Urea, DAP, KCl), paired with a mass-flow soft sensor[cite: 20, 29, 30, 31, 39].
+* **Control Comparison:** Evaluated **Cascade PI** (faster transient response, higher overshoot) against **Discrete LQR + Observer** (smoother response with no overshoot, better suited to variable walking speeds).
+* **Tech Stack:** Python, MATLAB / Simulink, QGIS.
 
-## Core Functionality
-* Motor speed and position/step control via Pololu driver interface.
-* Automated dosing routines for controlled fertilizer delivery.
-* Hardware-software integration for field testing and calibration.
+## Authors
+Luis Alberto Parada Sutachan, Santiago Aguilar Posada — Universidad de Ibagué (2024).
