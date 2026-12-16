@@ -1,5 +1,2 @@
-# dispensador
-proyecto de grado codigo para adminsitrar motores pololu por rasberry para un dispensador de fertilizante
-prueba primer commit
-
-prueba funcionando motores con la mente
+# Dispensador de Fertilizante 
+Proyecto de grado codigo para adminsitrar motores pololu por rasberry para un dispensador de fertilizante
